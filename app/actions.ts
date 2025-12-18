@@ -36,7 +36,7 @@ export async function generateSpeech(input: string) {
     // Convert the ArrayBuffer to a base64 string
     const base64Audio = Buffer.from(audioBuffer).toString("base64")
 
-    // Calculate elapsed time in seconds
+    // Calculated time.
     const elapsedTime = (Date.now() - startTime) / 1000;
 
     return { 
